@@ -20,4 +20,4 @@ Check out the live app here: [Easy Weather App](https://anvesh-easy-weather.netl
 ## Setup & Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/anvesh-527/weather-app.git
+   git clone https://github.com/Saptharshi07/Weather-App.git
